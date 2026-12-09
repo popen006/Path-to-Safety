@@ -1,0 +1,7 @@
+survey [['Current Situation', 160.7420017039562, [50, 45, 3, 0]], ['Earlier Warning', 129.61199888212482, [50, 45, 3, 0]], ['More Vehicles', 160.7420017039562, [50, 45, 3, 0]], ['Different Evacuation Decisions', 152.1972359322579, [50, 45, 3, 0]], ['Improved Assignment', 160.7420017039562, [50, 45, 3, 0]]]
+survey end {'occ': [50, 45, 3, 0], 'hh': [10, 9, 1, 0], 'reserved': [50, 45, 3, 0], 'waiting': 0, 'pending': 0, 'transit': 0, 'vulnArrived': 19, 'evacuated': 20, 'persons': 98}
+overflow {'occ': [0, 0, 0, 98], 'hh': [0, 0, 0, 20], 'reserved': [0, 0, 0, 98], 'waiting': 0, 'pending': 0, 'transit': 0, 'vulnArrived': 19, 'evacuated': 20, 'persons': 98}
+edit [{'z': 0, 'size': 12, 'slot': 0, 'mode': 'walk', 'dest': 0, 'prep': 22.53773632846876, 'travel': 25.606404414957638, 'delay': 0, 'access': 4.440002350597101, 'help': 'No', 'v': [2, 0, 0, 0, 0, 0, 0, 0]}, 109]
+full [['Current Situation', 1090.6138513304695, [300, 200, 200, 8930], 190], ['Earlier Warning', 1042.2523360666548, [300, 200, 200, 8930], 190], ['More Vehicles', 1018.1444751872239, [300, 200, 200, 8930], 189], ['Different Evacuation Decisions', 1105.763033024569, [300, 200, 200, 8930], 186], ['Improved Assignment', 1077.6135680128193, [300, 200, 200, 8930], 187]]
+full end {'occ': [300, 200, 200, 8930], 'hh': [55, 63, 57, 2241], 'reserved': [300, 200, 200, 8930], 'waiting': 0, 'pending': 0, 'transit': 0, 'vulnArrived': 2168, 'evacuated': 2416, 'persons': 9630}
+external focus OK

@@ -1,0 +1,26 @@
+loaded full-geography.js
+console error THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch
+console error THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch
+console error THREE.WebGLRenderer: Error creating WebGL context.
+loaded app.js
+console error THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch
+console error THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch
+console error THREE.WebGLRenderer: Error creating WebGL context.
+full mode ready Full geographic map · 2,416 synthetic dwellings
+tested coastal 1.75 {'hh': 1364, 'people': 5346, 'wet': 2416, 'exposed': 2416}
+tested combined 0.4 {'hh': 1404, 'people': 5473, 'wet': 2416, 'exposed': 2416}
+tested river 0 {'hh': 1406, 'people': 5483, 'wet': 0, 'exposed': 0}
+tested rain 0.72 {'hh': 1404, 'people': 5473, 'wet': 2416, 'exposed': 2182}
+console error THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch
+console error THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch
+console error THREE.WebGLRenderer: Error creating WebGL context.
+console error THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch
+console error THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch
+console error THREE.WebGLRenderer: Error creating WebGL context.
+console error THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch
+console error THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch
+console error THREE.WebGLRenderer: Error creating WebGL context.
+console error THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch
+console error THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch
+console error THREE.WebGLRenderer: Error creating WebGL context.
+PASS: geographic 2,416 mode, all live counts, map controls, flood/depth controls, 12,080 CSV rows, legacy and unchanged survey mode; no JavaScript page errors.

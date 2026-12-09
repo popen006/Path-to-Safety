@@ -1,0 +1,6 @@
+mechanism,peak,scenario,main_capacity,school1_capacity,school2_capacity,main_occupancy,school1_occupancy,school2_occupancy,public_households,relative_households,home_households,public_people,relative_people,home_people,evacuated_households,evacuated_persons,t50_evacuated_households_min,t90_evacuated_households_min,last_evacuation_arrival_min,last_public_arrival_min,all_outcomes_resolved_min
+rain,0.72,Current Situation,300,200,200,300,200,200,170,1316,930,700,5508,3422,1486,6208,92.075,153.852,217.462,116.262,217.462
+rain,0.72,Earlier Warning,300,200,200,300,200,200,170,1316,930,700,5508,3422,1486,6208,61.991,121.723,187.462,86.262,187.462
+rain,0.72,More Vehicles,300,200,200,300,200,200,170,1316,930,700,5508,3422,1486,6208,92.075,153.852,217.462,116.262,217.462
+rain,0.72,Different Evacuation Decisions,300,200,200,300,200,200,198,1337,881,700,5656,3274,1535,6356,72.265,127.453,194.416,173.764,194.416
+rain,0.72,Improved Assignment,300,200,200,300,200,200,170,1316,930,700,5508,3422,1486,6208,92.075,153.852,217.462,116.262,217.462

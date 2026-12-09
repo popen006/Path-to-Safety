@@ -1,0 +1,20 @@
+const geographicFeatures=[{"name": "SAN ROQUE STUDY AREA", "coords": [[123.0005338597199, 14.10456681482481], [123.0014928643176, 14.11449282105985], [122.9904368939107, 14.1274265017759], [122.9889239899262, 14.10625788791933], [123.0005338597199, 14.10456681482481]]}, {"name": "MAIN EVACUATION CENTER", "coords": [[122.9998906019698, 14.11105901558544]]}, {"name": "SCHOOL EVAC 1", "coords": [[122.9963619505487, 14.11364028756576]]}, {"name": "SCHOOL EVAC 2", "coords": [[122.9936327012844, 14.1167226854382]]}];
+(()=>{
+const dialog=document.getElementById('geodialog'), canvas=document.getElementById('geomap'), ctx=canvas.getContext('2d'), status=document.getElementById('geostatus');
+let ways=osmData.ways.filter(w=>w.kind==="road"||w.kind==="building").map(w=>({building:w.kind==="building",coords:w.coords.map(([x,z])=>[122.995+x*10/(111320*Math.cos(14.115*Math.PI/180)),14.115-z*10/110650])})); const boundary=geographicFeatures.find(f=>f.coords.length>1).coords;
+function draw(){
+ const all=[...boundary,...ways.flatMap(w=>w.coords)]; const minX=Math.min(...all.map(p=>p[0])),maxX=Math.max(...all.map(p=>p[0])),minY=Math.min(...all.map(p=>p[1])),maxY=Math.max(...all.map(p=>p[1]));
+ const cos=Math.cos((minY+maxY)/2*Math.PI/180),scale=Math.min(600/((maxX-minX)*cos),430/(maxY-minY));
+ const xy=([x,y])=>[350+(x-(minX+maxX)/2)*cos*scale,250-(y-(minY+maxY)/2)*scale];
+ function path(coords){ctx.beginPath();coords.forEach((p,i)=>{const [x,y]=xy(p);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});}
+ ctx.fillStyle='#f3f5ef';ctx.fillRect(0,0,700,500);path(boundary);ctx.fillStyle='#e1eadb';ctx.fill();ctx.strokeStyle='#397a64';ctx.lineWidth=2;ctx.stroke();ctx.save();
+ for(const w of ways){path(w.coords);if(w.building){ctx.fillStyle='#ae9478';ctx.fill();}else{ctx.strokeStyle='#666e70';ctx.lineWidth=2;ctx.stroke();}}
+ ctx.restore();for(const f of geographicFeatures.filter(f=>f.coords.length===1)){const [x,y]=xy(f.coords[0]);ctx.beginPath();ctx.arc(x,y,5,0,Math.PI*2);ctx.fillStyle='#176a51';ctx.fill();ctx.font='12px Arial';ctx.fillStyle='#172e29';ctx.fillText(f.name,Math.min(x+8,520),y-8);}
+ const whole=typeof activeFullGeo!=='undefined'&&activeFullGeo;
+ if(whole){const shore=fullGeoData.sourceConfig.coast.map(([x,z])=>[122.995+x*10/(111320*Math.cos(14.115*Math.PI/180)),14.115-z*10/110650]);path(shore);ctx.strokeStyle='#367f9f';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='#ba5d35';ctx.beginPath();for(const [,a,b] of fullGeoData.homes){const [x,y]=xy([122.995+a*10/(111320*Math.cos(14.115*Math.PI/180)),14.115-b*10/110650]);ctx.moveTo(x+1.25,y);ctx.arc(x,y,1.25,0,Math.PI*2);}ctx.fill();}
+ else for(const h of osmData.homes){const [x,y]=xy(h.lonlat);ctx.beginPath();ctx.arc(x,y,3.4,0,Math.PI*2);ctx.fillStyle='#ba5d35';ctx.fill();ctx.font='10px Arial';ctx.fillStyle='#66341e';ctx.fillText(h.id,x+4,y-3);}
+ ctx.fillText('N ↑',20,25);status.textContent=ways.length?`${ways.length} mapped road/building ways loaded (full imported extent). Orange markers: ${whole?'2,416 synthetic dwelling locations':'20 modeled household coordinates'}, not verified addresses.`:'KML boundary and three shelter pins only. No verified road/building geometry loaded.';
+}
+document.getElementById('geo').onclick=()=>{draw();dialog.showModal()};document.getElementById('geoclose').onclick=()=>dialog.close();
+document.getElementById('osmfile').onchange=async e=>{try{const file=e.target.files[0];if(!file)return;const xml=new DOMParser().parseFromString(await file.text(),'application/xml');if(xml.querySelector('parsererror')||xml.documentElement.localName!=='osm')throw Error('Expected OpenStreetMap XML');const nodes=new Map([...xml.querySelectorAll('node')].map(n=>[n.getAttribute('id'),[+n.getAttribute('lon'),+n.getAttribute('lat')]]));ways=[...xml.querySelectorAll('way')].filter(w=>w.querySelector('tag[k="highway"],tag[k="building"]')).map(w=>({building:!!w.querySelector('tag[k="building"]'),coords:[...w.querySelectorAll('nd')].map(n=>nodes.get(n.getAttribute('ref'))).filter(Boolean)})).filter(w=>w.coords.length>1);draw();}catch(err){status.textContent=err.message;}};
+})();

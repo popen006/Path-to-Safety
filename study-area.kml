@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="15C4cyk0enDlGCKGCokFlMkk3-51fOOTk">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>SAN ROQUE FLOOD</name>
+	<gx:CascadingStyle kml:id="__managed_style_0AB1655747434DD8F977_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0AB1655747434DD8F977_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0AB1655747434DD8F977">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0AB1655747434DD8F977_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0AB1655747434DD8F977_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0A15F98037434DD8F940">
+		<name>SAN ROQUE STUDY AREA</name>
+		<LookAt>
+			<longitude>122.9959510019996</longitude>
+			<latitude>14.12144381160088</latitude>
+			<altitude>1.589833153981983</altitude>
+			<heading>0.01039402952505133</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>8636.797531462507</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0AB1655747434DD8F977</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						123.0005338597199,14.10456681482481,0 123.0014928643176,14.11449282105985,0 122.9904368939107,14.1274265017759,0 122.9889239899262,14.10625788791933,0 123.0005338597199,14.10456681482481,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0B76F64FD5434DDC479C">
+		<name>MAIN EVACUATION CENTER</name>
+		<LookAt>
+			<longitude>122.9975404743711</longitude>
+			<latitude>14.11233737943454</latitude>
+			<altitude>1.729440061106311</altitude>
+			<heading>13.80021913796871</heading>
+			<tilt>26.81964329396596</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>533.9229799779423</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0AB1655747434DD8F977</styleUrl>
+		<Point>
+			<coordinates>122.9998906019698,14.11105901558544,3.636598210318001</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="002B4F1593434DDCF394">
+		<name>SCHOOL EVAC 1</name>
+		<LookAt>
+			<longitude>122.9966649259795</longitude>
+			<latitude>14.11408114781371</latitude>
+			<altitude>2.283706362704117</altitude>
+			<heading>13.80022988685764</heading>
+			<tilt>26.81982029765273</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>577.5492481488618</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0AB1655747434DD8F977</styleUrl>
+		<Point>
+			<coordinates>122.9963619505487,14.11364028756576,1.955758502452805</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08F494960F434DDD2C10">
+		<name>SCHOOL EVAC 2</name>
+		<LookAt>
+			<longitude>122.997192279254</longitude>
+			<latitude>14.11388336179899</latitude>
+			<altitude>2.650840499938423</altitude>
+			<heading>13.80039463722778</heading>
+			<tilt>26.82256801547221</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1254.780901045015</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0AB1655747434DD8F977</styleUrl>
+		<Point>
+			<coordinates>122.9936327012844,14.1167226854382,1.640553688875861</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>

@@ -1,0 +1,1 @@
+PASS 5 default configurations at rain 0.72m, capacity 300/200/200; person/household conservation, shelter capacity, fleet loads, finite events, timing metrics, 7 live snapshots per configuration

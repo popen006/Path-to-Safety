@@ -1,0 +1,2 @@
+default: {'counts': {'public_shelter': 170, 'relative_friend': 1316, 'stayed_home': 930}, 'persons': {'public_shelter': 700, 'relative_friend': 5508, 'stayed_home': 3422}, 'occupancy': [300, 200, 200]}
+PASS: UI, editable capacities, reset, monitor, CSV, flood/scenario changes, survey regression; no page errors.

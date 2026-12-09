@@ -1,0 +1,141 @@
+mechanism,reference_peak_m,scenario,display_seed,paired_replicates,t50_min,t90_min,all_safe_min,all_safe_min_across_seeds,all_safe_max_across_seeds,modeled_homes_wet_at_peak
+rain,0,Current Situation,2026,25,84.96,144.41,157.91,157.91,219.24,0
+rain,0,Earlier Warning,2026,25,54.96,114.41,127.91,127.91,189.24,0
+rain,0,More Vehicles,2026,25,84.96,144.41,157.91,157.91,219.24,0
+rain,0,Different Evacuation Decisions,2026,25,76.36,119.41,150.83,123.72,174.24,0
+rain,0,Improved Assignment,2026,25,84.96,144.41,157.91,157.91,219.24,0
+rain,0.15,Current Situation,2026,25,84.96,144.74,158.49,158.49,220.07,20
+rain,0.15,Earlier Warning,2026,25,54.96,114.5,128.23,128.23,190.07,20
+rain,0.15,More Vehicles,2026,25,84.96,144.74,158.49,158.49,220.07,20
+rain,0.15,Different Evacuation Decisions,2026,25,76.36,119.54,151.11,124.02,175.07,20
+rain,0.15,Improved Assignment,2026,25,84.96,144.74,158.49,158.49,220.07,20
+rain,0.4,Current Situation,2026,25,84.96,145.34,159.48,159.48,221.46,20
+rain,0.4,Earlier Warning,2026,25,54.96,114.78,128.82,128.82,191.46,20
+rain,0.4,More Vehicles,2026,25,84.96,145.34,159.48,159.48,221.46,20
+rain,0.4,Different Evacuation Decisions,2026,25,76.36,119.88,151.59,124.58,176.46,20
+rain,0.4,Improved Assignment,2026,25,84.96,145.34,159.48,159.48,221.46,20
+rain,0.72,Current Situation,2026,25,84.96,146.12,160.74,160.74,223.23,20
+rain,0.72,Earlier Warning,2026,25,54.96,115.22,129.61,129.61,193.23,20
+rain,0.72,More Vehicles,2026,25,84.96,146.12,160.74,160.74,223.23,20
+rain,0.72,Different Evacuation Decisions,2026,25,76.36,120.37,152.2,125.35,178.23,20
+rain,0.72,Improved Assignment,2026,25,84.96,146.12,160.74,160.74,223.23,20
+rain,0.755,Current Situation,2026,25,84.96,146.2,160.88,160.88,223.43,20
+rain,0.755,Earlier Warning,2026,25,54.96,115.26,129.69,129.69,193.43,20
+rain,0.755,More Vehicles,2026,25,84.96,146.2,160.88,160.88,223.43,20
+rain,0.755,Different Evacuation Decisions,2026,25,76.36,120.42,152.26,125.43,178.43,20
+rain,0.755,Improved Assignment,2026,25,84.96,146.2,160.88,160.88,223.43,20
+rain,1.255,Current Situation,2026,25,84.97,147.39,162.85,162.85,226.2,20
+rain,1.255,Earlier Warning,2026,25,54.96,115.83,130.88,130.88,196.2,20
+rain,1.255,More Vehicles,2026,25,84.97,147.39,162.85,162.85,226.2,20
+rain,1.255,Different Evacuation Decisions,2026,25,76.36,121.09,153.22,126.57,181.2,20
+rain,1.255,Improved Assignment,2026,25,84.97,147.39,162.85,162.85,226.2,20
+rain,1.75,Current Situation,2026,25,84.97,148.57,164.8,164.8,228.94,20
+rain,1.75,Earlier Warning,2026,25,54.96,116.39,132.05,132.05,198.94,20
+rain,1.75,More Vehicles,2026,25,84.97,148.57,164.8,164.8,228.94,20
+rain,1.75,Different Evacuation Decisions,2026,25,76.36,121.75,154.16,127.69,183.94,20
+rain,1.75,Improved Assignment,2026,25,84.97,148.57,164.8,164.8,228.94,20
+river,0,Current Situation,2026,25,84.96,144.41,157.91,157.91,219.24,0
+river,0,Earlier Warning,2026,25,54.96,114.41,127.91,127.91,189.24,0
+river,0,More Vehicles,2026,25,84.96,144.41,157.91,157.91,219.24,0
+river,0,Different Evacuation Decisions,2026,25,76.36,119.41,150.83,123.72,174.24,0
+river,0,Improved Assignment,2026,25,84.96,144.41,157.91,157.91,219.24,0
+river,0.15,Current Situation,2026,25,84.96,144.65,158.4,158.4,220.0,20
+river,0.15,Earlier Warning,2026,25,54.96,114.41,127.92,127.92,190.0,20
+river,0.15,More Vehicles,2026,25,84.96,144.65,158.4,158.4,220.0,20
+river,0.15,Different Evacuation Decisions,2026,25,76.36,119.41,151.08,123.72,175.0,20
+river,0.15,Improved Assignment,2026,25,84.96,144.65,158.4,158.4,220.0,20
+river,0.4,Current Situation,2026,25,84.96,145.21,159.29,159.29,221.27,20
+river,0.4,Earlier Warning,2026,25,54.96,114.49,128.35,128.35,191.27,20
+river,0.4,More Vehicles,2026,25,84.96,145.21,159.29,159.29,221.27,20
+river,0.4,Different Evacuation Decisions,2026,25,76.36,119.6,151.52,123.96,176.27,20
+river,0.4,Improved Assignment,2026,25,84.96,145.21,159.29,159.29,221.27,20
+river,0.72,Current Situation,2026,25,84.96,145.94,160.44,160.44,222.89,20
+river,0.72,Earlier Warning,2026,25,54.96,114.9,129.04,129.04,192.89,20
+river,0.72,More Vehicles,2026,25,84.96,145.94,160.44,160.44,222.89,20
+river,0.72,Different Evacuation Decisions,2026,25,76.36,120.07,152.08,124.62,177.89,20
+river,0.72,Improved Assignment,2026,25,84.96,145.94,160.44,160.44,222.89,20
+river,0.755,Current Situation,2026,25,84.96,146.02,160.57,160.57,223.07,20
+river,0.755,Earlier Warning,2026,25,54.96,114.92,129.1,129.1,193.07,20
+river,0.755,More Vehicles,2026,25,84.96,146.02,160.57,160.57,223.07,20
+river,0.755,Different Evacuation Decisions,2026,25,76.36,120.11,152.14,124.66,178.07,20
+river,0.755,Improved Assignment,2026,25,84.96,146.02,160.57,160.57,223.07,20
+river,1.255,Current Situation,2026,25,84.96,147.09,162.33,162.33,225.61,20
+river,1.255,Earlier Warning,2026,25,54.96,115.26,129.88,129.88,195.61,20
+river,1.255,More Vehicles,2026,25,84.96,147.09,162.33,162.33,225.61,20
+river,1.255,Different Evacuation Decisions,2026,25,76.36,120.57,153.01,125.29,180.61,20
+river,1.255,Improved Assignment,2026,25,84.96,147.09,162.33,162.33,225.61,20
+river,1.75,Current Situation,2026,25,84.96,148.15,164.08,164.08,228.12,20
+river,1.75,Earlier Warning,2026,25,54.96,115.6,130.67,130.67,198.12,20
+river,1.75,More Vehicles,2026,25,84.96,148.15,164.08,164.08,228.12,20
+river,1.75,Different Evacuation Decisions,2026,25,76.36,121.02,153.88,125.91,183.12,20
+river,1.75,Improved Assignment,2026,25,84.96,148.15,164.08,164.08,228.12,20
+coastal,0,Current Situation,2026,25,84.96,144.41,157.91,157.91,219.24,0
+coastal,0,Earlier Warning,2026,25,54.96,114.41,127.91,127.91,189.24,0
+coastal,0,More Vehicles,2026,25,84.96,144.41,157.91,157.91,219.24,0
+coastal,0,Different Evacuation Decisions,2026,25,76.36,119.41,150.83,123.72,174.24,0
+coastal,0,Improved Assignment,2026,25,84.96,144.41,157.91,157.91,219.24,0
+coastal,0.15,Current Situation,2026,25,84.96,144.67,158.41,158.41,220.0,20
+coastal,0.15,Earlier Warning,2026,25,54.96,114.41,127.92,127.92,190.0,20
+coastal,0.15,More Vehicles,2026,25,84.96,144.67,158.41,158.41,220.0,20
+coastal,0.15,Different Evacuation Decisions,2026,25,76.36,119.41,151.1,123.72,175.0,20
+coastal,0.15,Improved Assignment,2026,25,84.96,144.67,158.41,158.41,220.0,20
+coastal,0.4,Current Situation,2026,25,84.96,145.23,159.3,159.3,221.27,20
+coastal,0.4,Earlier Warning,2026,25,54.96,114.53,128.36,128.36,191.27,20
+coastal,0.4,More Vehicles,2026,25,84.96,145.23,159.3,159.3,221.27,20
+coastal,0.4,Different Evacuation Decisions,2026,25,76.36,119.65,151.57,123.97,176.27,20
+coastal,0.4,Improved Assignment,2026,25,84.96,145.23,159.3,159.3,221.27,20
+coastal,0.72,Current Situation,2026,25,84.96,145.97,160.45,160.45,222.9,20
+coastal,0.72,Earlier Warning,2026,25,54.96,114.95,129.05,129.05,192.9,20
+coastal,0.72,More Vehicles,2026,25,84.96,145.97,160.45,160.45,222.9,20
+coastal,0.72,Different Evacuation Decisions,2026,25,76.36,120.12,152.17,124.63,177.9,20
+coastal,0.72,Improved Assignment,2026,25,84.96,145.97,160.45,160.45,222.9,20
+coastal,0.755,Current Situation,2026,25,84.96,146.05,160.57,160.57,223.08,20
+coastal,0.755,Earlier Warning,2026,25,54.96,114.98,129.11,129.11,193.08,20
+coastal,0.755,More Vehicles,2026,25,84.96,146.05,160.57,160.57,223.08,20
+coastal,0.755,Different Evacuation Decisions,2026,25,76.36,120.16,152.23,124.68,178.08,20
+coastal,0.755,Improved Assignment,2026,25,84.96,146.05,160.57,160.57,223.08,20
+coastal,1.255,Current Situation,2026,25,84.96,147.13,162.34,162.34,225.62,20
+coastal,1.255,Earlier Warning,2026,25,54.96,115.36,129.91,129.91,195.62,20
+coastal,1.255,More Vehicles,2026,25,84.96,147.13,162.34,162.34,225.62,20
+coastal,1.255,Different Evacuation Decisions,2026,25,76.36,120.65,153.16,125.32,180.62,20
+coastal,1.255,Improved Assignment,2026,25,84.96,147.13,162.34,162.34,225.62,20
+coastal,1.75,Current Situation,2026,25,84.96,148.21,164.09,164.09,228.13,20
+coastal,1.75,Earlier Warning,2026,25,54.96,115.73,130.7,130.7,198.13,20
+coastal,1.75,More Vehicles,2026,25,84.96,148.21,164.09,164.09,228.13,20
+coastal,1.75,Different Evacuation Decisions,2026,25,76.36,121.14,154.09,125.95,183.13,20
+coastal,1.75,Improved Assignment,2026,25,84.96,148.21,164.09,164.09,228.13,20
+combined,0,Current Situation,2026,25,84.96,144.41,157.91,157.91,219.24,0
+combined,0,Earlier Warning,2026,25,54.96,114.41,127.91,127.91,189.24,0
+combined,0,More Vehicles,2026,25,84.96,144.41,157.91,157.91,219.24,0
+combined,0,Different Evacuation Decisions,2026,25,76.36,119.41,150.83,123.72,174.24,0
+combined,0,Improved Assignment,2026,25,84.96,144.41,157.91,157.91,219.24,0
+combined,0.15,Current Situation,2026,25,84.96,144.74,158.49,158.49,220.07,20
+combined,0.15,Earlier Warning,2026,25,54.96,114.5,128.23,128.23,190.07,20
+combined,0.15,More Vehicles,2026,25,84.96,144.74,158.49,158.49,220.07,20
+combined,0.15,Different Evacuation Decisions,2026,25,76.36,119.54,151.11,124.02,175.07,20
+combined,0.15,Improved Assignment,2026,25,84.96,144.74,158.49,158.49,220.07,20
+combined,0.4,Current Situation,2026,25,84.96,145.34,159.48,159.48,221.46,20
+combined,0.4,Earlier Warning,2026,25,54.96,114.78,128.82,128.82,191.46,20
+combined,0.4,More Vehicles,2026,25,84.96,145.34,159.48,159.48,221.46,20
+combined,0.4,Different Evacuation Decisions,2026,25,76.36,119.88,151.59,124.58,176.46,20
+combined,0.4,Improved Assignment,2026,25,84.96,145.34,159.48,159.48,221.46,20
+combined,0.72,Current Situation,2026,25,84.96,146.12,160.74,160.74,223.23,20
+combined,0.72,Earlier Warning,2026,25,54.96,115.22,129.61,129.61,193.23,20
+combined,0.72,More Vehicles,2026,25,84.96,146.12,160.74,160.74,223.23,20
+combined,0.72,Different Evacuation Decisions,2026,25,76.36,120.37,152.21,125.35,178.23,20
+combined,0.72,Improved Assignment,2026,25,84.96,146.12,160.74,160.74,223.23,20
+combined,0.755,Current Situation,2026,25,84.96,146.2,160.88,160.88,223.43,20
+combined,0.755,Earlier Warning,2026,25,54.96,115.26,129.69,129.69,193.43,20
+combined,0.755,More Vehicles,2026,25,84.96,146.2,160.88,160.88,223.43,20
+combined,0.755,Different Evacuation Decisions,2026,25,76.36,120.42,152.28,125.43,178.43,20
+combined,0.755,Improved Assignment,2026,25,84.96,146.2,160.88,160.88,223.43,20
+combined,1.255,Current Situation,2026,25,84.97,147.39,162.85,162.85,226.2,20
+combined,1.255,Earlier Warning,2026,25,54.96,115.83,130.88,130.88,196.2,20
+combined,1.255,More Vehicles,2026,25,84.97,147.39,162.85,162.85,226.2,20
+combined,1.255,Different Evacuation Decisions,2026,25,76.36,121.09,153.24,126.57,181.2,20
+combined,1.255,Improved Assignment,2026,25,84.97,147.39,162.85,162.85,226.2,20
+combined,1.75,Current Situation,2026,25,84.97,148.57,164.8,164.8,228.94,20
+combined,1.75,Earlier Warning,2026,25,54.96,116.39,132.05,132.05,198.94,20
+combined,1.75,More Vehicles,2026,25,84.97,148.57,164.8,164.8,228.94,20
+combined,1.75,Different Evacuation Decisions,2026,25,76.36,121.75,154.2,127.69,183.94,20
+combined,1.75,Improved Assignment,2026,25,84.97,148.57,164.8,164.8,228.94,20

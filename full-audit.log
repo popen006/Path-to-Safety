@@ -1,0 +1,4 @@
+PASS: 2,416 distinct dry modeled homes, exact zone and resident counts, all road/pickup paths, dry assumed connectors and hazard-arrival check.
+Modeled home-to-network connectors: median 31.9 m; maximum 445.6 m. Min dwelling center spacing 6.00 m.
+PASS: 140 replay records reproduced; every household event, fleet capacity, queue ordering, monitor partition and comparison/CSV threshold checked.
+PASS: all 25-seed clearance ranges independently regenerated for 140 configurations (3,500 runs).

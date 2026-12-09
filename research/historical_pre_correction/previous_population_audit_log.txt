@@ -1,0 +1,2 @@
+PASS: 20 household assignments, current hazard arrays, 140 configurations regenerated at seed 2026, display metrics and research CSV.
+PASS: 35 legacy full-population outcome rows match embedded event records.

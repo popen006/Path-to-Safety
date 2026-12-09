@@ -1,0 +1,402 @@
+[
+  {
+    "help": "No",
+    "decision": "Prepare belongings first, then evacuate",
+    "prep": "Not sure",
+    "mode": "Walking",
+    "need": "Maybe, depending on the flood situation",
+    "dest": "Municipal Evacuation and Convention Center",
+    "travel": "21–30 minutes",
+    "size": "1–2 people",
+    "v": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "No",
+    "decision": "Wait and observe the water level",
+    "prep": "Not sure",
+    "mode": "Using a borrowed or shared vehicle",
+    "need": "Yes",
+    "dest": "Higher ground or another safe place",
+    "travel": "10–20 minutes",
+    "size": "5–6 people",
+    "v": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "Not sure",
+    "decision": "Prepare belongings first, then evacuate",
+    "prep": "Not sure",
+    "mode": "Using our own vehicle",
+    "need": "Yes",
+    "dest": "Relative's or friend's house",
+    "travel": "10–20 minutes",
+    "size": "5–6 people",
+    "v": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "Yes",
+    "decision": "Evacuate immediately",
+    "prep": "Not sure",
+    "mode": "Walking",
+    "need": "Yes",
+    "dest": "Municipal Evacuation and Convention Center",
+    "travel": "Not sure or have not evacuated before",
+    "size": "3–4 people",
+    "v": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "No",
+    "decision": "Prepare belongings first, then evacuate",
+    "prep": "Not sure",
+    "mode": "Using our own vehicle",
+    "need": "Maybe, depending on the flood situation",
+    "dest": "Municipal Evacuation and Convention Center",
+    "travel": "10–20 minutes",
+    "size": "5–6 people",
+    "v": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "No",
+    "decision": "Prepare belongings first, then evacuate",
+    "prep": "15–30 minutes",
+    "mode": "Using our own vehicle",
+    "need": "Yes",
+    "dest": "Municipal Evacuation and Convention Center",
+    "travel": "10–20 minutes",
+    "size": "5–6 people",
+    "v": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "Yes",
+    "decision": "Wait for transportation",
+    "prep": "1–2 hours",
+    "mode": "Walking",
+    "need": "Yes",
+    "dest": "Relative's or friend's house",
+    "travel": "10–20 minutes",
+    "size": "3–4 people",
+    "v": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "Yes",
+    "decision": "Evacuate only when water enters the house",
+    "prep": "15–30 minutes",
+    "mode": "Using a borrowed or shared vehicle",
+    "need": "Yes",
+    "dest": "Municipal Evacuation and Convention Center",
+    "travel": "21–30 minutes",
+    "size": "3–4 people",
+    "v": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "Yes",
+    "decision": "Prepare belongings first, then evacuate",
+    "prep": "15–30 minutes",
+    "mode": "Using our own vehicle",
+    "need": "Yes",
+    "dest": "Relative's or friend's house",
+    "travel": "Less than 10 minutes",
+    "size": "3–4 people",
+    "v": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "No",
+    "decision": "Wait and observe the water level",
+    "prep": "Less than 15 minutes",
+    "mode": "Walking",
+    "need": "Yes",
+    "dest": "Another official evacuation center",
+    "travel": "Less than 10 minutes",
+    "size": "3–4 people",
+    "v": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "No",
+    "decision": "Wait for further instructions",
+    "prep": "15–30 minutes",
+    "mode": "Using our own vehicle",
+    "need": "Yes",
+    "dest": "Municipal Evacuation and Convention Center",
+    "travel": "Less than 10 minutes",
+    "size": "5–6 people",
+    "v": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "Yes",
+    "decision": "Prepare belongings first, then evacuate",
+    "prep": "15–30 minutes",
+    "mode": "Using our own vehicle",
+    "need": "Yes",
+    "dest": "Another official evacuation center",
+    "travel": "21–30 minutes",
+    "size": "3–4 people",
+    "v": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "Yes",
+    "decision": "Wait for transportation",
+    "prep": "31–60 minutes",
+    "mode": "Using a borrowed or shared vehicle",
+    "need": "No",
+    "dest": "Municipal Evacuation and Convention Center",
+    "travel": "10–20 minutes",
+    "size": "5–6 people",
+    "v": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "Yes",
+    "decision": "Wait and observe the water level",
+    "prep": "31–60 minutes",
+    "mode": "Using a barangay or LGU vehicle",
+    "need": "Yes",
+    "dest": "Another official evacuation center",
+    "travel": "31–60 minutes",
+    "size": "3–4 people",
+    "v": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "help": "No",
+    "decision": "Wait for transportation",
+    "prep": "15–30 minutes",
+    "mode": "Walking",
+    "need": "Yes",
+    "dest": "Municipal Evacuation and Convention Center",
+    "travel": "10–20 minutes",
+    "size": "7 or more people",
+    "v": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "No",
+    "decision": "Prepare belongings first, then evacuate",
+    "prep": "15–30 minutes",
+    "mode": "Using our own vehicle",
+    "need": "Yes",
+    "dest": "Relative's or friend's house",
+    "travel": "10–20 minutes",
+    "size": "3–4 people",
+    "v": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "Yes",
+    "decision": "Wait and observe the water level",
+    "prep": "15–30 minutes",
+    "mode": "Using a borrowed or shared vehicle",
+    "need": "Maybe, depending on the flood situation",
+    "dest": "Municipal Evacuation and Convention Center",
+    "travel": "10–20 minutes",
+    "size": "7 or more people",
+    "v": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "Yes",
+    "decision": "Wait and observe the water level",
+    "prep": "15–30 minutes",
+    "mode": "Commute",
+    "need": "Yes",
+    "dest": "Relative's or friend's house",
+    "travel": "10–20 minutes",
+    "size": "7 or more people",
+    "v": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "help": "No",
+    "decision": "Wait and observe the water level",
+    "prep": "15–30 minutes",
+    "mode": "Using a borrowed or shared vehicle",
+    "need": "Yes",
+    "dest": "Municipal Evacuation and Convention Center",
+    "travel": "10–20 minutes",
+    "size": "3–4 people",
+    "v": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "help": "No",
+    "decision": "Evacuate only when water enters the house",
+    "prep": "1–2 hours",
+    "mode": "Using a borrowed or shared vehicle",
+    "need": "Yes",
+    "dest": "Relative's or friend's house",
+    "travel": "21–30 minutes",
+    "size": "7 or more people",
+    "v": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

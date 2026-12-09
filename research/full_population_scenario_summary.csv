@@ -1,0 +1,141 @@
+population,households,residents,mechanism,reference_peak_m,scenario,seed,t50_min,t90_min,all_safe_min,all_safe_min_across_seeds,all_safe_max_across_seeds,replicates
+synthetic_full_geographic,2416,9630,rain,0,Current Situation,2026,97.86,531.52,628.02,585.33,675.05,25
+synthetic_full_geographic,2416,9630,rain,0,Earlier Warning,2026,67.86,501.52,598.02,555.33,645.05,25
+synthetic_full_geographic,2416,9630,rain,0,More Vehicles,2026,97.26,428.4,510.28,476.32,532.83,25
+synthetic_full_geographic,2416,9630,rain,0,Different Evacuation Decisions,2026,86.84,508.61,619.09,586.73,655.73,25
+synthetic_full_geographic,2416,9630,rain,0,Improved Assignment,2026,97.31,504.94,596.17,583.71,665.04,25
+synthetic_full_geographic,2416,9630,rain,0.15,Current Situation,2026,97.94,540.89,640.22,599.84,688.26,25
+synthetic_full_geographic,2416,9630,rain,0.15,Earlier Warning,2026,67.86,510.13,609.47,565.28,657.51,25
+synthetic_full_geographic,2416,9630,rain,0.15,More Vehicles,2026,97.3,435.09,518.97,485.65,539.59,25
+synthetic_full_geographic,2416,9630,rain,0.15,Different Evacuation Decisions,2026,86.84,517.79,630.64,597.51,667.71,25
+synthetic_full_geographic,2416,9630,rain,0.15,Improved Assignment,2026,97.36,515.3,625.25,594.68,678.11,25
+synthetic_full_geographic,2416,9630,rain,0.4,Current Situation,2026,98.14,556.74,660.8,618.08,697.28,25
+synthetic_full_geographic,2416,9630,rain,0.4,Earlier Warning,2026,67.86,524.85,628.82,582.15,672.51,25
+synthetic_full_geographic,2416,9630,rain,0.4,More Vehicles,2026,97.41,449.34,536.14,503.15,559.84,25
+synthetic_full_geographic,2416,9630,rain,0.4,Different Evacuation Decisions,2026,86.84,533.54,650.15,617.32,690.1,25
+synthetic_full_geographic,2416,9630,rain,0.4,Improved Assignment,2026,97.47,529.31,645.27,606.55,702.93,25
+synthetic_full_geographic,2416,9630,rain,0.72,Current Situation,2026,98.4,577.29,687.37,641.63,737.42,25
+synthetic_full_geographic,2416,9630,rain,0.72,Earlier Warning,2026,67.86,543.97,653.97,603.98,700.21,25
+synthetic_full_geographic,2416,9630,rain,0.72,More Vehicles,2026,97.66,443.34,535.74,520.18,577.69,25
+synthetic_full_geographic,2416,9630,rain,0.72,Different Evacuation Decisions,2026,86.9,553.98,675.27,636.71,720.1,25
+synthetic_full_geographic,2416,9630,rain,0.72,Improved Assignment,2026,97.76,547.16,652.42,630.35,731.42,25
+synthetic_full_geographic,2416,9630,rain,0.755,Current Situation,2026,98.42,579.53,690.28,644.18,740.4,25
+synthetic_full_geographic,2416,9630,rain,0.755,Earlier Warning,2026,67.86,546.03,656.71,606.41,703.07,25
+synthetic_full_geographic,2416,9630,rain,0.755,More Vehicles,2026,97.67,444.95,537.78,522.25,580.15,25
+synthetic_full_geographic,2416,9630,rain,0.755,Different Evacuation Decisions,2026,86.9,556.19,678.0,639.25,716.27,25
+synthetic_full_geographic,2416,9630,rain,0.755,Improved Assignment,2026,97.78,546.99,655.15,632.87,731.63,25
+synthetic_full_geographic,2416,9630,rain,1.255,Current Situation,2026,98.72,611.26,731.78,680.75,791.25,25
+synthetic_full_geographic,2416,9630,rain,1.255,Earlier Warning,2026,67.86,575.62,695.83,645.36,738.85,25
+synthetic_full_geographic,2416,9630,rain,1.255,More Vehicles,2026,97.97,466.76,567.04,549.63,614.39,25
+synthetic_full_geographic,2416,9630,rain,1.255,Different Evacuation Decisions,2026,87.05,587.87,717.08,675.96,764.97,25
+synthetic_full_geographic,2416,9630,rain,1.255,Improved Assignment,2026,98.08,577.11,694.29,672.88,776.77,25
+synthetic_full_geographic,2416,9630,rain,1.75,Current Situation,2026,99.01,644.56,772.05,716.98,825.8,25
+synthetic_full_geographic,2416,9630,rain,1.75,Earlier Warning,2026,67.86,602.28,734.12,679.32,793.15,25
+synthetic_full_geographic,2416,9630,rain,1.75,More Vehicles,2026,98.24,490.3,595.37,583.08,652.09,25
+synthetic_full_geographic,2416,9630,rain,1.75,Different Evacuation Decisions,2026,87.2,619.36,755.78,709.96,803.99,25
+synthetic_full_geographic,2416,9630,rain,1.75,Improved Assignment,2026,98.39,606.71,733.09,703.1,820.95,25
+synthetic_full_geographic,2416,9630,river,0,Current Situation,2026,97.86,531.52,628.02,585.33,675.05,25
+synthetic_full_geographic,2416,9630,river,0,Earlier Warning,2026,67.86,501.52,598.02,555.33,645.05,25
+synthetic_full_geographic,2416,9630,river,0,More Vehicles,2026,97.26,428.4,510.28,476.32,532.83,25
+synthetic_full_geographic,2416,9630,river,0,Different Evacuation Decisions,2026,86.84,508.61,619.09,586.73,655.73,25
+synthetic_full_geographic,2416,9630,river,0,Improved Assignment,2026,97.31,504.94,596.17,583.71,665.04,25
+synthetic_full_geographic,2416,9630,river,0.15,Current Situation,2026,97.86,539.71,638.99,594.79,686.87,25
+synthetic_full_geographic,2416,9630,river,0.15,Earlier Warning,2026,67.86,508.96,608.32,564.13,656.45,25
+synthetic_full_geographic,2416,9630,river,0.15,More Vehicles,2026,97.26,434.83,518.45,481.49,542.19,25
+synthetic_full_geographic,2416,9630,river,0.15,Different Evacuation Decisions,2026,86.84,516.88,629.17,596.28,666.13,25
+synthetic_full_geographic,2416,9630,river,0.15,Improved Assignment,2026,97.31,513.77,625.26,593.42,679.6,25
+synthetic_full_geographic,2416,9630,river,0.4,Current Situation,2026,97.86,553.84,657.68,611.0,709.57,25
+synthetic_full_geographic,2416,9630,river,0.4,Earlier Warning,2026,67.86,522.09,625.91,579.23,666.93,25
+synthetic_full_geographic,2416,9630,river,0.4,More Vehicles,2026,97.26,425.99,534.05,493.35,552.35,25
+synthetic_full_geographic,2416,9630,river,0.4,Different Evacuation Decisions,2026,86.84,531.17,646.44,614.39,683.58,25
+synthetic_full_geographic,2416,9630,river,0.4,Improved Assignment,2026,97.31,526.69,642.62,605.66,700.12,25
+synthetic_full_geographic,2416,9630,river,0.72,Current Situation,2026,97.86,572.38,681.98,652.57,730.52,25
+synthetic_full_geographic,2416,9630,river,0.72,Earlier Warning,2026,67.86,539.26,648.79,599.04,704.0,25
+synthetic_full_geographic,2416,9630,river,0.72,More Vehicles,2026,97.26,439.07,551.66,517.09,576.83,25
+synthetic_full_geographic,2416,9630,river,0.72,Different Evacuation Decisions,2026,86.84,549.78,668.85,636.01,712.21,25
+synthetic_full_geographic,2416,9630,river,0.72,Improved Assignment,2026,97.32,543.0,645.84,632.17,722.42,25
+synthetic_full_geographic,2416,9630,river,0.755,Current Situation,2026,97.86,574.36,684.61,655.07,733.27,25
+synthetic_full_geographic,2416,9630,river,0.755,Earlier Warning,2026,67.86,541.11,651.28,601.16,705.84,25
+synthetic_full_geographic,2416,9630,river,0.755,More Vehicles,2026,97.26,440.5,553.68,518.97,579.16,25
+synthetic_full_geographic,2416,9630,river,0.755,Different Evacuation Decisions,2026,86.84,551.78,671.26,638.3,714.9,25
+synthetic_full_geographic,2416,9630,river,0.755,Improved Assignment,2026,97.32,544.87,648.26,634.54,729.82,25
+synthetic_full_geographic,2416,9630,river,1.255,Current Situation,2026,97.86,602.72,722.2,674.22,777.78,25
+synthetic_full_geographic,2416,9630,river,1.255,Earlier Warning,2026,67.86,567.29,686.72,631.6,743.23,25
+synthetic_full_geographic,2416,9630,river,1.255,More Vehicles,2026,97.26,460.41,560.51,543.22,606.72,25
+synthetic_full_geographic,2416,9630,river,1.255,Different Evacuation Decisions,2026,86.84,580.27,706.28,670.97,756.74,25
+synthetic_full_geographic,2416,9630,river,1.255,Improved Assignment,2026,97.33,568.08,684.44,660.35,766.84,25
+synthetic_full_geographic,2416,9630,river,1.75,Current Situation,2026,97.87,632.87,759.02,697.8,811.49,25
+synthetic_full_geographic,2416,9630,river,1.75,Earlier Warning,2026,67.86,593.43,721.72,661.75,781.82,25
+synthetic_full_geographic,2416,9630,river,1.75,More Vehicles,2026,97.26,484.11,586.7,566.14,641.31,25
+synthetic_full_geographic,2416,9630,river,1.75,Different Evacuation Decisions,2026,86.84,608.46,740.6,703.33,789.18,25
+synthetic_full_geographic,2416,9630,river,1.75,Improved Assignment,2026,97.33,594.58,718.99,695.59,804.72,25
+synthetic_full_geographic,2416,9630,coastal,0,Current Situation,2026,97.86,531.52,628.02,585.33,675.05,25
+synthetic_full_geographic,2416,9630,coastal,0,Earlier Warning,2026,67.86,501.52,598.02,555.33,645.05,25
+synthetic_full_geographic,2416,9630,coastal,0,More Vehicles,2026,97.26,428.4,510.28,476.32,532.83,25
+synthetic_full_geographic,2416,9630,coastal,0,Different Evacuation Decisions,2026,86.84,508.61,619.09,586.73,655.73,25
+synthetic_full_geographic,2416,9630,coastal,0,Improved Assignment,2026,97.31,504.94,596.17,583.71,665.04,25
+synthetic_full_geographic,2416,9630,coastal,0.15,Current Situation,2026,97.89,540.71,640.16,612.01,691.27,25
+synthetic_full_geographic,2416,9630,coastal,0.15,Earlier Warning,2026,67.86,510.0,609.45,565.25,659.14,25
+synthetic_full_geographic,2416,9630,coastal,0.15,More Vehicles,2026,97.28,435.69,519.49,482.0,543.97,25
+synthetic_full_geographic,2416,9630,coastal,0.15,Different Evacuation Decisions,2026,86.84,517.85,630.39,597.42,672.71,25
+synthetic_full_geographic,2416,9630,coastal,0.15,Improved Assignment,2026,97.34,515.2,626.3,594.46,680.6,25
+synthetic_full_geographic,2416,9630,coastal,0.4,Current Situation,2026,98.05,556.24,660.69,632.39,707.91,25
+synthetic_full_geographic,2416,9630,coastal,0.4,Earlier Warning,2026,67.86,524.5,628.77,581.99,682.43,25
+synthetic_full_geographic,2416,9630,coastal,0.4,More Vehicles,2026,97.36,449.81,536.0,502.29,558.92,25
+synthetic_full_geographic,2416,9630,coastal,0.4,Different Evacuation Decisions,2026,86.84,533.59,649.49,617.24,686.63,25
+synthetic_full_geographic,2416,9630,coastal,0.4,Improved Assignment,2026,97.44,529.13,645.35,609.4,701.16,25
+synthetic_full_geographic,2416,9630,coastal,0.72,Current Situation,2026,98.33,576.42,687.29,651.45,740.48,25
+synthetic_full_geographic,2416,9630,coastal,0.72,Earlier Warning,2026,67.86,543.23,653.89,603.86,708.2,25
+synthetic_full_geographic,2416,9630,coastal,0.72,More Vehicles,2026,97.56,442.22,534.83,517.89,576.87,25
+synthetic_full_geographic,2416,9630,coastal,0.72,Different Evacuation Decisions,2026,86.86,553.8,674.19,640.58,716.73,25
+synthetic_full_geographic,2416,9630,coastal,0.72,Improved Assignment,2026,97.67,543.6,652.06,629.79,732.41,25
+synthetic_full_geographic,2416,9630,coastal,0.755,Current Situation,2026,98.35,578.64,690.17,654.15,743.48,25
+synthetic_full_geographic,2416,9630,coastal,0.755,Earlier Warning,2026,67.86,545.27,656.62,606.22,711.05,25
+synthetic_full_geographic,2416,9630,coastal,0.755,More Vehicles,2026,97.58,444.29,557.19,524.1,585.31,25
+synthetic_full_geographic,2416,9630,coastal,0.755,Different Evacuation Decisions,2026,86.86,555.97,676.87,643.11,719.75,25
+synthetic_full_geographic,2416,9630,coastal,0.755,Improved Assignment,2026,97.69,545.28,654.75,632.35,735.53,25
+synthetic_full_geographic,2416,9630,coastal,1.255,Current Situation,2026,98.67,609.91,731.6,675.85,782.85,25
+synthetic_full_geographic,2416,9630,coastal,1.255,Earlier Warning,2026,67.86,574.22,695.73,639.99,747.65,25
+synthetic_full_geographic,2416,9630,coastal,1.255,More Vehicles,2026,97.89,468.04,588.25,551.09,617.83,25
+synthetic_full_geographic,2416,9630,coastal,1.255,Different Evacuation Decisions,2026,86.93,587.12,715.28,671.59,764.15,25
+synthetic_full_geographic,2416,9630,coastal,1.255,Improved Assignment,2026,98.01,576.11,716.68,665.54,772.75,25
+synthetic_full_geographic,2416,9630,coastal,1.75,Current Situation,2026,99.0,639.8,771.72,731.43,823.39,25
+synthetic_full_geographic,2416,9630,coastal,1.75,Earlier Warning,2026,67.86,603.17,734.31,673.46,791.02,25
+synthetic_full_geographic,2416,9630,coastal,1.75,More Vehicles,2026,98.19,488.88,621.11,582.08,651.76,25
+synthetic_full_geographic,2416,9630,coastal,1.75,Different Evacuation Decisions,2026,87.03,618.49,753.27,707.02,803.24,25
+synthetic_full_geographic,2416,9630,coastal,1.75,Improved Assignment,2026,98.28,605.23,730.52,709.51,819.45,25
+synthetic_full_geographic,2416,9630,combined,0,Current Situation,2026,97.86,531.52,628.02,585.33,675.05,25
+synthetic_full_geographic,2416,9630,combined,0,Earlier Warning,2026,67.86,501.52,598.02,555.33,645.05,25
+synthetic_full_geographic,2416,9630,combined,0,More Vehicles,2026,97.26,428.4,510.28,476.32,532.83,25
+synthetic_full_geographic,2416,9630,combined,0,Different Evacuation Decisions,2026,86.84,508.61,619.09,586.73,655.73,25
+synthetic_full_geographic,2416,9630,combined,0,Improved Assignment,2026,97.31,504.94,596.17,583.71,665.04,25
+synthetic_full_geographic,2416,9630,combined,0.15,Current Situation,2026,97.94,540.97,640.35,612.35,693.04,25
+synthetic_full_geographic,2416,9630,combined,0.15,Earlier Warning,2026,67.86,510.32,609.61,565.42,651.54,25
+synthetic_full_geographic,2416,9630,combined,0.15,More Vehicles,2026,97.3,435.2,519.09,487.09,539.65,25
+synthetic_full_geographic,2416,9630,combined,0.15,Different Evacuation Decisions,2026,86.84,517.99,630.71,597.66,667.78,25
+synthetic_full_geographic,2416,9630,combined,0.15,Improved Assignment,2026,97.37,515.08,625.42,594.25,680.8,25
+synthetic_full_geographic,2416,9630,combined,0.4,Current Situation,2026,98.14,556.99,661.14,614.4,713.69,25
+synthetic_full_geographic,2416,9630,combined,0.4,Earlier Warning,2026,67.86,525.08,629.17,582.49,682.95,25
+synthetic_full_geographic,2416,9630,combined,0.4,More Vehicles,2026,97.47,450.09,536.45,499.42,559.72,25
+synthetic_full_geographic,2416,9630,combined,0.4,Different Evacuation Decisions,2026,86.84,533.98,650.33,617.64,684.12,25
+synthetic_full_geographic,2416,9630,combined,0.4,Improved Assignment,2026,97.52,528.66,646.19,607.61,704.13,25
+synthetic_full_geographic,2416,9630,combined,0.72,Current Situation,2026,98.43,577.71,687.99,642.94,731.67,25
+synthetic_full_geographic,2416,9630,combined,0.72,Earlier Warning,2026,67.86,544.29,654.52,604.6,700.82,25
+synthetic_full_geographic,2416,9630,combined,0.72,More Vehicles,2026,97.68,446.66,537.69,520.05,581.58,25
+synthetic_full_geographic,2416,9630,combined,0.72,Different Evacuation Decisions,2026,86.9,554.65,675.62,641.25,722.37,25
+synthetic_full_geographic,2416,9630,combined,0.72,Improved Assignment,2026,97.79,545.35,652.91,630.87,733.11,25
+synthetic_full_geographic,2416,9630,combined,0.755,Current Situation,2026,98.46,579.96,690.92,645.53,734.69,25
+synthetic_full_geographic,2416,9630,combined,0.755,Earlier Warning,2026,67.86,546.38,657.28,607.0,714.74,25
+synthetic_full_geographic,2416,9630,combined,0.755,More Vehicles,2026,97.7,448.28,539.77,522.13,584.67,25
+synthetic_full_geographic,2416,9630,combined,0.755,Different Evacuation Decisions,2026,86.91,556.89,678.33,643.82,728.7,25
+synthetic_full_geographic,2416,9630,combined,0.755,Improved Assignment,2026,97.81,547.45,655.71,633.49,736.61,25
+synthetic_full_geographic,2416,9630,combined,1.255,Current Situation,2026,98.82,612.02,732.88,682.63,787.48,25
+synthetic_full_geographic,2416,9630,combined,1.255,Earlier Warning,2026,67.86,576.15,696.89,646.22,750.47,25
+synthetic_full_geographic,2416,9630,combined,1.255,More Vehicles,2026,98.08,468.12,568.47,551.43,614.42,25
+synthetic_full_geographic,2416,9630,combined,1.255,Different Evacuation Decisions,2026,87.05,588.96,717.57,675.68,760.28,25
+synthetic_full_geographic,2416,9630,combined,1.255,Improved Assignment,2026,98.15,575.68,694.86,674.9,776.71,25
+synthetic_full_geographic,2416,9630,combined,1.75,Current Situation,2026,99.15,643.86,774.56,741.07,833.41,25
+synthetic_full_geographic,2416,9630,combined,1.75,Earlier Warning,2026,67.86,605.88,736.06,680.62,792.69,25
+synthetic_full_geographic,2416,9630,combined,1.75,More Vehicles,2026,98.46,490.92,597.73,577.7,647.39,25
+synthetic_full_geographic,2416,9630,combined,1.75,Different Evacuation Decisions,2026,87.2,620.62,756.47,711.39,802.24,25
+synthetic_full_geographic,2416,9630,combined,1.75,Improved Assignment,2026,98.5,604.68,733.91,718.41,823.53,25
